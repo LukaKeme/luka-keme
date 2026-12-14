@@ -3,11 +3,11 @@
 /* Pine bark palette, taken from the Lithuanian pine forest photos:
    bark for actions, deep bark brown for dark sections, moss for highlights, sepia ink for the doodles. */
 :root{
-  --paper:#f2f2ec; --paper-2:#e5e5dc;
-  --ink:#231f1c; --ink-soft:#5b544e; --rule:rgba(35,31,28,.15);
+  --paper:#f3f4f1; --paper-2:#e6e9e4;
+  --ink:#202427; --ink-soft:#545a5e; --rule:rgba(32,36,39,.15);
   --accent:#9a3f26; --accent-2:#80331e; --on-accent:#fff;
-  --field:#2a2320; --field-ink:#f3efe9; --field-soft:#cbbfb4;
-  --mark:#c9d65c; --dd:#3d2c22;  --error:#a1321a;
+  --field:#262a2c; --field-ink:#f1f2ef; --field-soft:#c3c8cb;
+  --mark:#d3dc8c; --dd:#3d2c22;  --error:#a1321a;
 }
 /* seven text sizes, nothing in between */
 :root{
@@ -21,7 +21,7 @@
   --gutter:clamp(18px,4vw,64px);
   --cg:clamp(16px,2.2vw,32px);   /* one column gap for the whole site */
   --max:1280px;
-  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --serif:"Brygada 1918",Georgia,"Times New Roman",serif;
   --sans:"Alegreya Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -325,7 +325,7 @@ html[lang="lt"] .voices{quotes:"\201E" "\201C"}
 }
 
 /* Spiral marker: one drawn mark used for lists across the site */
-:root{--spiral:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13.20 12.00 L13.27 12.12 L13.33 12.25 L13.37 12.40 L13.39 12.55 L13.40 12.72 L13.39 12.88 L13.36 13.06 L13.31 13.23 L13.24 13.41 L13.15 13.58 L13.03 13.74 L12.89 13.90 L12.74 14.05 L12.56 14.18 L12.36 14.30 L12.15 14.40 L11.92 14.47 L11.68 14.53 L11.43 14.56 L11.17 14.57 L10.90 14.55 L10.63 14.50 L10.36 14.42 L10.09 14.31 L9.83 14.17 L9.57 14.01 L9.33 13.81 L9.11 13.59 L8.90 13.34 L8.72 13.07 L8.56 12.77 L8.43 12.45 L8.33 12.12 L8.26 11.76 L8.22 11.40 L8.22 11.03 L8.26 10.65 L8.34 10.28 L8.45 9.90 L8.60 9.53 L8.79 9.17 L9.02 8.83 L9.29 8.50 L9.59 8.20 L9.92 7.92 L10.29 7.68 L10.68 7.46 L11.10 7.29 L11.54 7.15 L12.00 7.05 L12.47 7.00 L12.96 6.99 L13.44 7.03 L13.93 7.12 L14.42 7.26 L14.89 7.44 L15.36 7.67 L15.80 7.95 L16.22 8.28 L16.61 8.65 L16.97 9.06 L17.29 9.51 L17.57 9.99 L17.81 10.51 L18.00 11.05 L18.14 11.61 L18.22 12.20 L18.25 12.79 L18.22 13.39 L18.13 13.99 L17.99 14.59 L17.78 15.18 L17.52 15.75 L17.20 16.30 L16.83 16.83 L16.40 17.32 L15.92 17.77 L15.40 18.18 L14.83 18.54 L14.22 18.85 L13.59 19.10 L12.92 19.29 L12.23 19.42 L11.53 19.49 L10.82 19.48 L10.10 19.41 L9.38 19.27 L8.68 19.06 L7.99 18.78 L7.33 18.43 L6.69 18.02 L6.10 17.54 L5.54 17.01 L5.03 16.42 L4.58 15.78 L4.19 15.09 L3.86 14.36 L3.60 13.60 L3.41 12.81 L3.30 12.00 L3.26 11.17 L3.31 10.34 L3.43 9.51 L3.63 8.69 L3.91 7.88 L4.27 7.10 L4.71 6.35 L5.22 5.63 L5.80 4.97 L6.45 4.35 L7.15 3.80 L7.91 3.31 L8.72 2.90 L9.58 2.56 L10.46 2.30 L11.38 2.12 L12.31 2.03 L13.26 2.03 L14.21 2.12 L15.15 2.30' fill='none' stroke='%239a3f26' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");--spiral-ink:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13.20 12.00 L13.27 12.12 L13.33 12.25 L13.37 12.40 L13.39 12.55 L13.40 12.72 L13.39 12.88 L13.36 13.06 L13.31 13.23 L13.24 13.41 L13.15 13.58 L13.03 13.74 L12.89 13.90 L12.74 14.05 L12.56 14.18 L12.36 14.30 L12.15 14.40 L11.92 14.47 L11.68 14.53 L11.43 14.56 L11.17 14.57 L10.90 14.55 L10.63 14.50 L10.36 14.42 L10.09 14.31 L9.83 14.17 L9.57 14.01 L9.33 13.81 L9.11 13.59 L8.90 13.34 L8.72 13.07 L8.56 12.77 L8.43 12.45 L8.33 12.12 L8.26 11.76 L8.22 11.40 L8.22 11.03 L8.26 10.65 L8.34 10.28 L8.45 9.90 L8.60 9.53 L8.79 9.17 L9.02 8.83 L9.29 8.50 L9.59 8.20 L9.92 7.92 L10.29 7.68 L10.68 7.46 L11.10 7.29 L11.54 7.15 L12.00 7.05 L12.47 7.00 L12.96 6.99 L13.44 7.03 L13.93 7.12 L14.42 7.26 L14.89 7.44 L15.36 7.67 L15.80 7.95 L16.22 8.28 L16.61 8.65 L16.97 9.06 L17.29 9.51 L17.57 9.99 L17.81 10.51 L18.00 11.05 L18.14 11.61 L18.22 12.20 L18.25 12.79 L18.22 13.39 L18.13 13.99 L17.99 14.59 L17.78 15.18 L17.52 15.75 L17.20 16.30 L16.83 16.83 L16.40 17.32 L15.92 17.77 L15.40 18.18 L14.83 18.54 L14.22 18.85 L13.59 19.10 L12.92 19.29 L12.23 19.42 L11.53 19.49 L10.82 19.48 L10.10 19.41 L9.38 19.27 L8.68 19.06 L7.99 18.78 L7.33 18.43 L6.69 18.02 L6.10 17.54 L5.54 17.01 L5.03 16.42 L4.58 15.78 L4.19 15.09 L3.86 14.36 L3.60 13.60 L3.41 12.81 L3.30 12.00 L3.26 11.17 L3.31 10.34 L3.43 9.51 L3.63 8.69 L3.91 7.88 L4.27 7.10 L4.71 6.35 L5.22 5.63 L5.80 4.97 L6.45 4.35 L7.15 3.80 L7.91 3.31 L8.72 2.90 L9.58 2.56 L10.46 2.30 L11.38 2.12 L12.31 2.03 L13.26 2.03 L14.21 2.12 L15.15 2.30' fill='none' stroke='%23231f1c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+:root{--spiral:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13.20 12.00 L13.27 12.12 L13.33 12.25 L13.37 12.40 L13.39 12.55 L13.40 12.72 L13.39 12.88 L13.36 13.06 L13.31 13.23 L13.24 13.41 L13.15 13.58 L13.03 13.74 L12.89 13.90 L12.74 14.05 L12.56 14.18 L12.36 14.30 L12.15 14.40 L11.92 14.47 L11.68 14.53 L11.43 14.56 L11.17 14.57 L10.90 14.55 L10.63 14.50 L10.36 14.42 L10.09 14.31 L9.83 14.17 L9.57 14.01 L9.33 13.81 L9.11 13.59 L8.90 13.34 L8.72 13.07 L8.56 12.77 L8.43 12.45 L8.33 12.12 L8.26 11.76 L8.22 11.40 L8.22 11.03 L8.26 10.65 L8.34 10.28 L8.45 9.90 L8.60 9.53 L8.79 9.17 L9.02 8.83 L9.29 8.50 L9.59 8.20 L9.92 7.92 L10.29 7.68 L10.68 7.46 L11.10 7.29 L11.54 7.15 L12.00 7.05 L12.47 7.00 L12.96 6.99 L13.44 7.03 L13.93 7.12 L14.42 7.26 L14.89 7.44 L15.36 7.67 L15.80 7.95 L16.22 8.28 L16.61 8.65 L16.97 9.06 L17.29 9.51 L17.57 9.99 L17.81 10.51 L18.00 11.05 L18.14 11.61 L18.22 12.20 L18.25 12.79 L18.22 13.39 L18.13 13.99 L17.99 14.59 L17.78 15.18 L17.52 15.75 L17.20 16.30 L16.83 16.83 L16.40 17.32 L15.92 17.77 L15.40 18.18 L14.83 18.54 L14.22 18.85 L13.59 19.10 L12.92 19.29 L12.23 19.42 L11.53 19.49 L10.82 19.48 L10.10 19.41 L9.38 19.27 L8.68 19.06 L7.99 18.78 L7.33 18.43 L6.69 18.02 L6.10 17.54 L5.54 17.01 L5.03 16.42 L4.58 15.78 L4.19 15.09 L3.86 14.36 L3.60 13.60 L3.41 12.81 L3.30 12.00 L3.26 11.17 L3.31 10.34 L3.43 9.51 L3.63 8.69 L3.91 7.88 L4.27 7.10 L4.71 6.35 L5.22 5.63 L5.80 4.97 L6.45 4.35 L7.15 3.80 L7.91 3.31 L8.72 2.90 L9.58 2.56 L10.46 2.30 L11.38 2.12 L12.31 2.03 L13.26 2.03 L14.21 2.12 L15.15 2.30' fill='none' stroke='%239a3f26' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");--spiral-ink:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13.20 12.00 L13.27 12.12 L13.33 12.25 L13.37 12.40 L13.39 12.55 L13.40 12.72 L13.39 12.88 L13.36 13.06 L13.31 13.23 L13.24 13.41 L13.15 13.58 L13.03 13.74 L12.89 13.90 L12.74 14.05 L12.56 14.18 L12.36 14.30 L12.15 14.40 L11.92 14.47 L11.68 14.53 L11.43 14.56 L11.17 14.57 L10.90 14.55 L10.63 14.50 L10.36 14.42 L10.09 14.31 L9.83 14.17 L9.57 14.01 L9.33 13.81 L9.11 13.59 L8.90 13.34 L8.72 13.07 L8.56 12.77 L8.43 12.45 L8.33 12.12 L8.26 11.76 L8.22 11.40 L8.22 11.03 L8.26 10.65 L8.34 10.28 L8.45 9.90 L8.60 9.53 L8.79 9.17 L9.02 8.83 L9.29 8.50 L9.59 8.20 L9.92 7.92 L10.29 7.68 L10.68 7.46 L11.10 7.29 L11.54 7.15 L12.00 7.05 L12.47 7.00 L12.96 6.99 L13.44 7.03 L13.93 7.12 L14.42 7.26 L14.89 7.44 L15.36 7.67 L15.80 7.95 L16.22 8.28 L16.61 8.65 L16.97 9.06 L17.29 9.51 L17.57 9.99 L17.81 10.51 L18.00 11.05 L18.14 11.61 L18.22 12.20 L18.25 12.79 L18.22 13.39 L18.13 13.99 L17.99 14.59 L17.78 15.18 L17.52 15.75 L17.20 16.30 L16.83 16.83 L16.40 17.32 L15.92 17.77 L15.40 18.18 L14.83 18.54 L14.22 18.85 L13.59 19.10 L12.92 19.29 L12.23 19.42 L11.53 19.49 L10.82 19.48 L10.10 19.41 L9.38 19.27 L8.68 19.06 L7.99 18.78 L7.33 18.43 L6.69 18.02 L6.10 17.54 L5.54 17.01 L5.03 16.42 L4.58 15.78 L4.19 15.09 L3.86 14.36 L3.60 13.60 L3.41 12.81 L3.30 12.00 L3.26 11.17 L3.31 10.34 L3.43 9.51 L3.63 8.69 L3.91 7.88 L4.27 7.10 L4.71 6.35 L5.22 5.63 L5.80 4.97 L6.45 4.35 L7.15 3.80 L7.91 3.31 L8.72 2.90 L9.58 2.56 L10.46 2.30 L11.38 2.12 L12.31 2.03 L13.26 2.03 L14.21 2.12 L15.15 2.30' fill='none' stroke='%23202427' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .topics .toc{border-bottom:0}
 .topics .toc a{border-top:0;position:relative;padding:14px 0 14px 40px}
 .topics .toc a:before{content:"";position:absolute;left:0;top:calc(14px + (1.35em - 22px)/2);width:22px;height:22px;background:var(--spiral) no-repeat center/contain;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
@@ -367,14 +367,14 @@ dl.rows dd{margin:0}
 .article section#hardest,.article section#sunkumai{max-width:none}
 .article section#hardest > p,.article section#sunkumai > p,.article section#hardest > h2,.article section#sunkumai > h2{max-width:54ch}
 .notes{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
-.notes li{position:relative;padding:30px 28px 30px;background:var(--note,#eef2c6);box-shadow:0 1px 1px rgba(35,31,28,.06),0 10px 24px -12px rgba(35,31,28,.28);transform:rotate(var(--tilt,-1deg));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s cubic-bezier(.2,.8,.2,1)}
+.notes li{position:relative;padding:30px 28px 30px;background:var(--note,#eef2c6);box-shadow:0 1px 1px rgba(32,36,39,.06),0 10px 24px -12px rgba(32,36,39,.28);transform:rotate(var(--tilt,-1deg));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s cubic-bezier(.2,.8,.2,1)}
 .notes li:nth-child(5n+1){--note:#eef2c6;--tilt:-1.6deg}
 .notes li:nth-child(5n+2){--note:#f4e6dc;--tilt:1.2deg;margin-top:28px}
 .notes li:nth-child(5n+3){--note:#efece4;--tilt:.8deg}
 .notes li:nth-child(5n+4){--note:#e9eed0;--tilt:-1deg;margin-top:28px}
 .notes li:nth-child(5n+5){--note:#f4e6dc;--tilt:1.4deg}
 .notes li:after{content:"";position:absolute;top:-14px;right:22px;width:40px;height:40px;background:var(--marker-spiral) no-repeat center/contain;transform:rotate(calc(var(--tilt) * -12))}
-.notes li:hover{transform:rotate(0deg) translateY(-2px);box-shadow:0 1px 1px rgba(35,31,28,.06),0 16px 30px -14px rgba(35,31,28,.32)}
+.notes li:hover{transform:rotate(0deg) translateY(-2px);box-shadow:0 1px 1px rgba(32,36,39,.06),0 16px 30px -14px rgba(32,36,39,.32)}
 .notes b{display:block;font-family:var(--serif);font-weight:500;font-size:var(--t3);line-height:1.25;padding-right:36px}
 .notes p{margin-top:10px;color:var(--ink);opacity:.82}
 @media (max-width:900px){
@@ -415,7 +415,7 @@ dl.rows dd{margin:0}
 .topics6{margin-top:20px}
 .topics6 li div p{margin-top:6px;font-size:var(--t5);color:var(--ink-soft);max-width:34em}
 .topics6 + .rows{margin-top:40px}
-.creature img{display:block;width:100%;height:auto;transform:rotate(-1.5deg);box-shadow:0 1px 1px rgba(35,31,28,.06),0 10px 24px -12px rgba(35,31,28,.28)}
+.creature img{display:block;width:100%;height:auto;transform:rotate(-1.5deg);box-shadow:0 1px 1px rgba(32,36,39,.06),0 10px 24px -12px rgba(32,36,39,.28)}
 /* home doodle: dark brown where it sits on the sky, white where it sits on the dark ground; site.js sets --split at the photo's horizon */
 .hero .fisher.on-sky{-webkit-mask-image:linear-gradient(to bottom,#000 calc(var(--split,100%) - 2%),transparent calc(var(--split,100%) + 2%));mask-image:linear-gradient(to bottom,#000 calc(var(--split,100%) - 2%),transparent calc(var(--split,100%) + 2%))}
 .hero .fisher.on-ground{-webkit-mask-image:linear-gradient(to bottom,transparent calc(var(--split,100%) - 2%),#000 calc(var(--split,100%) + 2%));mask-image:linear-gradient(to bottom,transparent calc(var(--split,100%) - 2%),#000 calc(var(--split,100%) + 2%))}
@@ -499,3 +499,4 @@ a:not(.book):not(.catch):not(.item):hover{text-decoration-color:var(--mark);text
 .skip{position:absolute;left:var(--gutter);top:-100px;z-index:10;background:var(--field);color:var(--field-ink);padding:12px 18px;font-weight:700;text-decoration:none}
 .skip:focus{top:12px}
 .article aside > a.book:first-child{margin-top:4px}
+.home .topics .toc span{font-size:var(--t-h3)}
