@@ -498,3 +498,4 @@ a:not(.book):not(.catch):not(.item):hover{text-decoration-color:var(--mark);text
 /* Skip link: hidden until a keyboard user tabs to it */
 .skip{position:absolute;left:var(--gutter);top:-100px;z-index:10;background:var(--field);color:var(--field-ink);padding:12px 18px;font-weight:700;text-decoration:none}
 .skip:focus{top:12px}
+.article aside > a.book:first-child{margin-top:4px}
