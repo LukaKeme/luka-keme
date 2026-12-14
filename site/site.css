@@ -15,9 +15,9 @@
   --t2:clamp(30px,3.2vw,46px);   /* section heading */
   --t-say:clamp(26px,2.6vw,38px); /* statement lines: the home topic list, the consultations sentence */
   --t-h3:clamp(22px,2.1vw,30px);  /* sub-heading, quotes */
-  --t3:clamp(20px,1.7vw,24px);   /* lead text, list titles */
-  --t4:19px;                     /* body */
-  --t5:16px;                     /* small print */
+  --t3:clamp(21px,1.95vw,27px);   /* lead text, list titles */
+  --t4:21px;                     /* body */
+  --t5:17px;                     /* small print */
   --gutter:clamp(18px,4vw,64px);
   --cg:clamp(16px,2.2vw,32px);   /* one column gap for the whole site */
   --max:1280px;
