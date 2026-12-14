@@ -146,7 +146,7 @@ footer.field{padding:72px 0 32px}
 .foot > ul:nth-of-type(2){grid-template-columns:1fr 1fr;column-gap:var(--cg)}
 .foot ul a{display:inline-flex;align-items:center;min-height:44px}
 .foot ul li.soft{padding:10px 0}
-.crisis{margin-top:48px;font-size:var(--t5);color:var(--field-soft);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.crisis{margin-top:48px;font-size:var(--t4);color:var(--field-soft);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 /* landing pages */
 .crumbs{font-size:var(--t5);color:var(--ink-soft);padding:10px 0}
@@ -513,7 +513,7 @@ main h2 + dl.rows,main h2 + .quotes{margin-top:40px}
 .home .groups-t h2 + .grow{margin-top:18px}
 /* keep long lines readable */
 .rows dd{max-width:36em}
-.crisis > :first-child{max-width:44em}
+.crisis > :first-child{text-wrap:balance}
 @media (max-width:900px){
   main h2 + p:not(.say){margin-top:16px}
   main h2 + dl.rows,main h2 + .quotes{margin-top:28px}
